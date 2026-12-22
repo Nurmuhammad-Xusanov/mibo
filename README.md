@@ -6,6 +6,8 @@ Mibo reacts to movement, taps, and petting with animated eyes (using [FluxGarage
 
 > **Status:** Work in progress. The firmware is working in Wokwi simulation and the 3D enclosure is ready to print; waiting for the real hardware parts to arrive for physical assembly and testing.
 
+![Mibo case overview](images/case_assembled.png)
+
 ## Parts
 
 - **MCU:** ESP32-S3 Super Mini
@@ -55,6 +57,10 @@ All CAD files live in [`cad/`](cad/):
 - [`cad/step/`](cad/step/) — STEP exports
 
 Outer dimensions are **45.0 x 38.7 x 24.5 mm** (46.7 mm tall including the keyring loop). The two halves align with a perimeter lip (0.28 mm tolerance) and fasten together with 4x M2x16mm screws so it's easy to open back up.
+
+| Front & back shells (interior) | Exploded assembly |
+| --- | --- |
+| ![Front and back shells](images/case_shells.png) | ![Exploded case assembly](images/case_exploded.png) |
 
 **Print settings (Creality Ender 3 / eSUN PLA):**
 - 0.4 mm nozzle, 0.16 mm layer height
