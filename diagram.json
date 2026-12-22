@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "author": "Nurmukhammad Khusanov",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-s3-devkitc-1",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-ssd1306",
+      "id": "oled",
+      "top": -190,
+      "left": 150,
+      "attrs": { "i2cAddress": "0x3c" }
+    },
+    {
+      "type": "wokwi-mpu6050",
+      "id": "imu",
+      "top": 200,
+      "left": 160,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_pet",
+      "top": 60,
+      "left": 300,
+      "attrs": { "color": "green", "label": "PET", "bounce": "0" }
+    }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+
+    [ "esp:8", "oled:DATA", "green", [ "h24", "v-130" ] ],
+    [ "esp:9", "oled:CLK", "blue", [ "h36", "v-120" ] ],
+    [ "esp:5V", "oled:VIN", "red", [ "h18", "v-210" ] ],
+    [ "esp:GND.1", "oled:GND", "black", [ "h42", "v-200" ] ],
+
+    [ "esp:8", "imu:SDA", "green", [ "h60", "v170" ] ],
+    [ "esp:9", "imu:SCL", "blue", [ "h72", "v180" ] ],
+    [ "esp:3V3.2", "imu:VCC", "red", [ "h84", "v160" ] ],
+    [ "esp:GND.2", "imu:GND", "black", [ "h48", "v150" ] ],
+
+    [ "esp:4", "btn_pet:1.l", "yellow", [ "h-20", "v50", "h320" ] ],
+    [ "btn_pet:2.l", "esp:GND.3", "black", [ "h-40", "v180" ] ]
+  ],
+  "dependencies": {}
+}

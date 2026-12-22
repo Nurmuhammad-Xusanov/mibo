@@ -1,0 +1,14 @@
+# Build & PlatformIO
+.pio/
+.vscode/
+
+# FreeCAD backups
+*.FCBak
+*.FCStd1
+*.FCStd2
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*~
+*.swp
