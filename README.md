@@ -62,12 +62,6 @@ Outer dimensions are **45.0 x 38.7 x 24.5 mm** (46.7 mm tall including the keyri
 | --- | --- |
 | ![Front and back shells](images/case_shells.png) | ![Exploded case assembly](images/case_exploded.png) |
 
-**Print settings (Creality Ender 3 / eSUN PLA):**
-- 0.4 mm nozzle, 0.16 mm layer height
-- 3–4 walls, 20% gyroid infill
-- No supports needed
-- 205–210 C nozzle / 60 C bed
-
 ## Next Steps
 
 - [ ] Assemble and test on real hardware once parts arrive
