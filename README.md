@@ -16,7 +16,7 @@ Mibo reacts to movement, taps, and petting with animated eyes (using [FluxGarage
 - **Touch:** TTP223 capacitive touch module (or direct copper pad on `GPIO 4`)
 - **Battery:** 3.7V 602530 450mAh LiPo
 - **Switch:** SS12D00G4 slide switch
-- **Fasteners:** 4x M2x16mm socket head screws
+- **Fasteners:** Internal `M2x4mm` pan-head screws (4x for OLED + up to 5x internal board/switch clamps); screwless snap-fit outer shell
 
 ## Wiring (Real Hardware)
 
@@ -56,7 +56,7 @@ All CAD files live in [`cad/`](cad/):
 - [`cad/stl/mibo_back.stl`](cad/stl/mibo_back.stl) — Back shell with top keychain loop, USB-C cutout, and switch slot (prints back-down)
 - [`cad/step/`](cad/step/) — STEP exports
 
-Outer dimensions are **47.0 x 39.9 x 24.5 mm** (47.9 mm tall including the keyring loop). The two halves align with a perimeter lip (0.28 mm tolerance) and fasten together with 4x M2x16mm screws so it's easy to open back up.
+Outer dimensions are **47.0 x 39.9 x 24.5 mm** (47.9 mm tall including the keyring loop). The two halves align with a perimeter lip (0.28 mm tolerance) and lock together with 4 hidden internal snap-fit clips so the exterior stays completely smooth and screw-free, while the OLED and internal modules fasten inside with common `M2x4mm` screws.
 
 | Front & back shells (interior) | Exploded assembly |
 | --- | --- |
