@@ -56,7 +56,7 @@ All CAD files live in [`cad/`](cad/):
 - [`cad/stl/mibo_back.stl`](cad/stl/mibo_back.stl) — Back shell with top keychain loop, USB-C cutout, and switch slot (prints back-down)
 - [`cad/step/`](cad/step/) — STEP exports
 
-Outer dimensions are **45.0 x 38.7 x 24.5 mm** (46.7 mm tall including the keyring loop). The two halves align with a perimeter lip (0.28 mm tolerance) and fasten together with 4x M2x16mm screws so it's easy to open back up.
+Outer dimensions are **47.0 x 39.9 x 24.5 mm** (47.9 mm tall including the keyring loop). The two halves align with a perimeter lip (0.28 mm tolerance) and fasten together with 4x M2x16mm screws so it's easy to open back up.
 
 | Front & back shells (interior) | Exploded assembly |
 | --- | --- |
